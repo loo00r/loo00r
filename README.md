@@ -172,11 +172,11 @@
 
 ---
 
-## 🎯 Current targets for 2026
+## 🎯 2027 Goals
 
-- [ ] Finish 6 production ready projects
-- [ ] Learning Rust
-- [ ] AWS cert
+- [ ] Become a Kaggle Expert
+- [ ] Launch my own blog
+- [ ] Bare-metal RL project
 
 ---
 
