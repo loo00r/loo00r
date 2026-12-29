@@ -172,7 +172,7 @@
 
 ---
 
-##  2027 Goals
+##  2027_goals
 
 - [ ] Become a Kaggle Expert
 - [ ] Launch my own blog
