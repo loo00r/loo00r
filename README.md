@@ -12,10 +12,10 @@
 
 ## 🚀 about_me
 
-- 🎓 **PhD Candidate in Electronics** (Embedded ML & IoT focus)
-- 🐍 **Python-powered AI/ML Engineer**
+-  **PhD Candidate in Electronics** (Embedded ML & IoT focus)
+-  **Python-powered AI/ML Engineer**
   
-- 📫 Contact me:
+   Contact me:
 <div align="center">
   <a href="mailto:sannymasters@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
