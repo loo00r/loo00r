@@ -1,4 +1,4 @@
-#  Grokking ML!
+#  Grokking_ML_&_RL!
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Machine+Learning+Engineer;AI+Engineer;Always+Learning+Something+New" alt="Typing SVG" />
@@ -15,7 +15,7 @@
 - **PhD Candidate in Electronics** (Embedded ML/RL, Telecom, Edge AI)
 - **Python-powered AI/ML Engineer**
   
-## Contact me:
+## contact_me:
 <div align="center">
   <a href="mailto:sannymasters@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -30,9 +30,9 @@
 
 ---
 
-## 🛠️ my_tech_stack
+##  my_tech_stack
 
-### Languages
+### languages
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
@@ -42,7 +42,7 @@
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
 </div>
 
-### Backend and ML
+### backend&ML
 <div align="center">
   <!-- ML Frameworks -->
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
@@ -101,7 +101,7 @@
 </div>
 
 
-### BD
+### bd
 <div align="center">
   <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
@@ -109,7 +109,7 @@
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
 </div>
 
-### Tools
+### tools
 <div align="center">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
@@ -150,7 +150,7 @@
 
 ---
 
-## 📊 GitHub stats
+##  gitHub_stats
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=loo00r&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
@@ -164,7 +164,7 @@
 ---
 
 
-## 📈 Contribution Graph
+##  contribution_graph
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=loo00r&theme=tokyo-night&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" />
@@ -172,7 +172,7 @@
 
 ---
 
-## 🎯 2027 Goals
+##  2027 Goals
 
 - [ ] Become a Kaggle Expert
 - [ ] Launch my own blog
@@ -180,7 +180,7 @@
 
 ---
 
-## 📫 contact_me
+##  contact_me
 
 <div align="center">
   <a href="mailto:sannymasters@gmail.com">
