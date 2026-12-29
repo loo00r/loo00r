@@ -162,13 +162,6 @@
 
 ---
 
-## 🏆 GitHub trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=loo00r&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4" />
-</div>
-
----
 
 ## 📈 Contribution Graph
 
