@@ -14,7 +14,7 @@
 
 - 🎓 **PhD Candidate in Electronics** (Embedded ML & IoT focus)
 - 🐍 **Python-powered AI/ML Engineer**
-- 🃏 Currently Learning **Rust**
+  
 - 📫 Contact me:
 <div align="center">
   <a href="mailto:sannymasters@gmail.com">
