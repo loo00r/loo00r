@@ -12,8 +12,8 @@
 
 ##  about_me
 
-  **PhD Candidate in Electronics** (Embedded ML & IoT focus)
-  **Python-powered AI/ML Engineer**
+**PhD Candidate in Electronics** (Embedded ML & IoT focus)
+**Python-powered AI/ML Engineer**
   
 ## Contact me:
 <div align="center">
