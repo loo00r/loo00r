@@ -12,7 +12,7 @@
 
 ##  about_me
 
-- **PhD Candidate in Electronics** (Embedded ML, Telecom)
+- **PhD Candidate in Electronics** (Embedded ML/RL, Telecom, Edge AI)
 - **Python-powered AI/ML Engineer**
   
 ## Contact me:
